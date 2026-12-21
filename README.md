@@ -39,10 +39,6 @@ I enjoy building software applications, working with data, and exploring how tec
 - Worked with Java, Spring Boot, Angular and Maven.
 - Collaborated in sprints and regular team stand-ups.
 
-### Featured Projects
-
-Coming soon – selected academic and personal projects.
-
 ### Languages
 
 - Bosnian – Native
